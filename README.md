@@ -11,6 +11,8 @@
 > 📢 **本提案正在公开征集意见。** 欢迎在 [Discussions](https://github.com/Yun-564/ai-memory-humanization-rfc/discussions/1) 或 [Issues](https://github.com/Yun-564/ai-memory-humanization-rfc/issues) 中对任何一条改造提出看法、质疑、经验或改进建议。
 > 完整设计见 [docs/RFC-001.md](docs/RFC-001.md)。
 
+> 🧩 **实现进展**：本 RFC 已在插件 [meow-memory-cortex](https://github.com/Yun-564/meow-memory-cortex) 中逐步落地（P0-P7 已实现并上线），欢迎对照代码与设计互相印证。
+
 </div>
 
 ---
